@@ -5,24 +5,25 @@
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <a href="https://github.com/AMG555">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&lines=Amal+George+%C2%B7+Product+Engineer;AI-Native+Builder+%C2%B7+Full-Stack+%2F+Systems;Architecture+%E2%86%92+Infrastructure+%E2%86%92+Deployment;SaaS+%C2%B7+Multi-Tenant+Systems+%C2%B7+Rust+%C2%B7+Edge+AI" alt="Typing SVG Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&lines=Amal+George+%C2%B7+Full-Stack+Product+Engineer;Web+%C2%B7+Mobile+%C2%B7+Backend+%C2%B7+Deployment;Open+for+Roles" alt="Typing SVG Banner" />
 </a>
 
 <p align="center">
-  <b>Product Engineer · AI-Native Builder · Full-Stack / Systems</b><br>
-  <sub>Independent Builder · Systems & SaaS Architecture</sub>
+  <b>Full-Stack Product Engineer</b><br>
+  <sub>Web · Mobile · Backend · Deployment</sub>
 </p>
 
 <p align="center">
-  <i>"I architect and ship products end-to-end — bridging system design, distributed data isolation, and resilient backend infrastructure into high-polish user software."</i>
+  <i>"I build and run software products end to end: web, mobile, backend, and deployment. Open for full-stack or backend roles at product teams and startups."</i>
 </p>
 
 <p align="center">
-  <a href="https://github.com/AMG555"><img src="https://img.shields.io/badge/Status-Actively_Building_Products-10b981?style=flat-square&logo=git&logoColor=white" alt="Status" /></a>
-  <a href="#-01-dormico--production-multi-tenant-hostel-management-saas"><img src="https://img.shields.io/badge/Flagship-Dormico.in-f59e0b?style=flat-square&logo=google-chrome&logoColor=white" alt="Dormico Flagship" /></a>
-  <a href="https://github.com/AMG555/VoxForge"><img src="https://img.shields.io/badge/Systems-VoxForge_(Rust)-orange?style=flat-square&logo=rust&logoColor=white" alt="VoxForge Rust" /></a>
-  <a href="https://github.com/amg555/smart-dustbin"><img src="https://img.shields.io/badge/Edge_AI-Smart_Bin-blue?style=flat-square&logo=raspberrypi&logoColor=white" alt="Smart Bin" /></a>
-  <a href="mailto:amgt503@gmail.com"><img src="https://img.shields.io/badge/Signal-Open_To_Engineering_Roles-a855f7?style=flat-square" alt="Open To Roles" /></a>
+  <a href="https://www.linkedin.com/in/amal-george-740036320"><img src="https://img.shields.io/badge/LinkedIn-Amal_George-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://amalgeorge.pages.dev"><img src="https://img.shields.io/badge/Portfolio-amalgeorge.pages.dev-0284C7?style=flat-square&logo=cloudflare&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:amgt503@gmail.com"><img src="https://img.shields.io/badge/Email-amgt503%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://dormico.in"><img src="https://img.shields.io/badge/Featured-Dormico.in-f59e0b?style=flat-square&logo=google-chrome&logoColor=white" alt="Dormico" /></a>
+  <a href="https://github.com/AMG555/VoxForge"><img src="https://img.shields.io/badge/Rust-VoxForge-orange?style=flat-square&logo=rust&logoColor=white" alt="VoxForge" /></a>
+  <a href="https://github.com/AMG555/smart-dustbin"><img src="https://img.shields.io/badge/Hardware-Smart_Bin-10b981?style=flat-square&logo=raspberrypi&logoColor=white" alt="Smart Bin" /></a>
 </p>
 
 </div>
@@ -35,32 +36,32 @@
 <tr>
 <td width="50%" valign="top">
 
-`🏢 MULTI-TENANT SAAS & PLATFORMS`  
-**Data Isolation · Billing Workflows · Reconciliation**  
-Production systems built around strict tenant boundaries (PostgreSQL RLS), automated recurring payment lifecycles, UPI AutoPay / e-mandate integration, and operational state machines.
+`🏢 WEB & MOBILE APPS`  
+**Web · Mobile · Deployment**  
+End-to-end web and Android apps built with Next.js, React Native (Expo), TypeScript, and Tailwind CSS.
 
 </td>
 <td width="50%" valign="top">
 
-`⚙️ SYSTEMS & PIPELINE RUNTIMES`  
-**Rust Workspaces · DAG Runners · Hardware Auto-Dispatch**  
-Modular, low-latency runtimes, directed acyclic graph (DAG) task execution, SIMD / GPU accelerator detection, and standards-compliant API surfaces.
+`🗄️ BACKEND & DATABASES`  
+**APIs · PostgreSQL · Supabase RLS**  
+APIs and databases using Node.js, Python (FastAPI), PostgreSQL, Supabase Row-Level Security, and Redis.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-`🤖 EDGE AI & HARDWARE INTEGRATION`  
-**Computer Vision · Embedded Linux · Physical Sorting**  
-Real-time object detection on edge devices (YOLO + Raspberry Pi), electromechanical actuation, sensor telemetry, and offline-first edge compute loops.
+`⚙️ RUST & SELF-HOSTED APIS`  
+**Axum · Hardware Detection · Auth**  
+Self-hosted text-to-speech server in Rust exposing multiple speech engines behind an OpenAI-compatible API with rate limiting.
 
 </td>
 <td width="50%" valign="top">
 
-`⚡ AI-NATIVE EXECUTION`  
-**Augmented Velocity · Human Architectural Ownership**  
-Leveraging intelligent agentic workflows to accelerate exploratory prototyping and eliminate repetitive code, while maintaining rigorous human judgment on boundaries, security, and schema invariants.
+`📷 COMPUTER VISION & RASPBERRY PI`  
+**YOLO · OpenCV · Offline Sorting**  
+Offline waste-sorting project running YOLOv11 and OpenCV on Raspberry Pi with servo motor control.
 
 </td>
 </tr>
@@ -70,8 +71,6 @@ Leveraging intelligent agentic workflows to accelerate exploratory prototyping a
 
 ### ◈ Selected Work
 
-Depth over breadth. Three projects demonstrating product delivery, systems engineering, and hardware-software integration.
-
 <br/>
 
 <!-- ── PROJECT 1: DORMICO (FLAGSHIP) ── -->
@@ -80,12 +79,12 @@ Depth over breadth. Three projects demonstrating product delivery, systems engin
 <tr>
 <td colspan="2">
   <div align="left">
-    <h3>✦ 01. Dormico — Production Multi-Tenant Hostel Management SaaS</h3>
+    <h3>✦ 01. Dormico — Hostel & PG Management Software</h3>
   </div>
-  <p><b>Commercial multi-tenant platform automating end-to-end hostel operations, occupancy tracking, and recurring financial reconciliation. Independently architected, developed, and deployed to production.</b></p>
+  <p><b>A subscription-based SaaS that helps hostel and PG owners manage tenants, rooms, and rent. I designed, built, deployed, and maintain it on my own, including the website, Android app, and database.</b></p>
   <div>
-    <a href="https://dormico.in"><img src="https://img.shields.io/badge/Deployment-Live_Production-10b981?style=flat-square&logo=vercel&logoColor=white" alt="Live Production" /></a>
-    <img src="https://img.shields.io/badge/Traction-35%2B_Registered_Users-38bdf8?style=flat-square" alt="35+ Registered Users" />
+    <a href="https://dormico.in"><img src="https://img.shields.io/badge/Status-Live_Product-10b981?style=flat-square&logo=google-chrome&logoColor=white" alt="Live Product" /></a>
+    <img src="https://img.shields.io/badge/Traction-40%2B_Hostels_Onboarded-38bdf8?style=flat-square" alt="40+ Hostels Onboarded" />
     <img src="https://img.shields.io/badge/Platform-Web_%2B_Android-f59e0b?style=flat-square&logo=android&logoColor=white" alt="Web and Android" />
     <img src="https://img.shields.io/badge/Source-Private_(Commercial)-475569?style=flat-square" alt="Commercial Source" />
   </div>
@@ -94,46 +93,43 @@ Depth over breadth. Three projects demonstrating product delivery, systems engin
 <tr>
 <td width="55%" valign="top">
 
-<h4>Architecture & Capabilities</h4>
+<h4>What It Does</h4>
 
-- **Multi-Tenant Boundary Isolation:** Database-level isolation built on Supabase PostgreSQL with strict Row-Level Security (RLS) policies, guaranteeing ironclad data separation across tenant contexts.
-- **Automated Billing & Reconciliation:** Recurring billing pipeline integrated with UPI AutoPay (e-mandates), handling automated invoicing, payment state transitions, and reconciliation.
-- **Dynamic Operations & Pricing:** Operational state machine tracking rooms, beds, resident onboarding/offboarding lifecycles, and occupancy-based dynamic rate adjustments.
-- **Full-Stack Delivery:** Production Next.js web application paired with a cross-platform React Native Android mobile client.
+- **Multi-Property Management:** Manages multiple hostels from one account, with separate data for each property.
+- **Occupancy Tracking:** Tracks tenants, rooms, and bed availability.
+- **Rent & Expenses:** Records rent payments, dues, expenses, and issues digital receipts.
+- **Tenant KYC:** Lets tenants complete KYC through a shared WhatsApp link.
+- **Staff Permissions:** Restricts staff access to specific properties.
 
 ```
-Next.js Web & React Native App
-      │ HTTPS / JWT Auth
-      ▼
+Next.js Web App & React Native Android App
+               │
+               ▼
 ┌──────────────────────────────────────────┐
-│            DORMICO ECOSYSTEM             │
-│  ┌────────────────────────────────────┐  │
-│  │ Supabase PostgreSQL + RLS Policies │  │
-│  │ (Strict Multi-Tenant Isolation)    │  │
-│  └───────┬────────────────────┬───────┘  │
-│          ▼                    ▼          │
-│  ┌───────────────┐    ┌───────────────┐  │
-│  │ UPI AutoPay   │    │  Dynamic Bed  │  │
-│  │ Mandate Engine│    │ State Machine │  │
-│  └───────────────┘    └───────────────┘  │
-└──────────────────────────────────────────┘
+│       Supabase (Auth + PostgreSQL)       │
+│   Row-Level Security per Owner/Property  │
+├────────────────────┬─────────────────────┤
+│ Rooms, Beds &      │ Rent, Dues,         │
+│ Staff Access       │ Receipts & WhatsApp │
+│                    │ Tenant KYC          │
+└────────────────────┴─────────────────────┘
 ```
 
 </td>
 <td width="45%" valign="top">
 
-<h4>Technical Profile</h4>
+<h4>How It's Built</h4>
 
-- **Web Interface:** Next.js, React, Tailwind CSS
-- **Mobile Client:** React Native / Expo (Android)
-- **Data & Auth:** PostgreSQL, Supabase (RLS), Supabase Auth
-- **Payments:** UPI AutoPay, Mandate Workflows, Webhook Handlers
-- **State & Cloud:** REST APIs, Cloud Functions, Edge CDN
+- **Web App:** Next.js, Tailwind CSS
+- **Android App:** React Native (Expo)
+- **Database & Auth:** Supabase (PostgreSQL) with Row-Level Security so each owner only sees their own data
+- **Access & Onboarding:** Property-scoped staff permissions and WhatsApp-shared KYC links
 
 <br/>
 
 <div align="center">
-  <a href="https://dormico.in"><b>🔗 Explore Live Platform (dormico.in) →</b></a>
+  <a href="https://dormico.in"><b>🔗 Visit dormico.in →</b></a><br>
+  <sub><i>Commercial product. Source code is private.</i></sub>
 </div>
 
 </td>
@@ -149,40 +145,34 @@ Next.js Web & React Native App
 <td width="50%" valign="top">
 
 <h3>✦ 02. VoxForge</h3>
-<b>Self-Hostable Multi-Engine TTS Platform</b>
+<b>Text-to-Speech Server (Rust)</b>
 
 <p>
-  <a href="https://github.com/AMG555/VoxForge"><img src="https://img.shields.io/badge/Status-Feature_Complete_v0.2.0_Beta-blue.svg" alt="Pre-v1.0 Status" /></a
+  <a href="https://github.com/AMG555/VoxForge/releases"><img src="https://img.shields.io/github/v/release/AMG555/VoxForge?style=flat-square&label=Release&color=f59e0b" alt="VoxForge Latest Release" /></a>
+  <a href="https://github.com/AMG555/VoxForge/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/AMG555/VoxForge/ci.yml?style=flat-square&label=CI" alt="VoxForge CI Status" /></a>
   <a href="https://github.com/AMG555/VoxForge"><img src="https://img.shields.io/badge/Repo-AMG555%2FVoxForge-blue?style=flat-square&logo=github&logoColor=white" alt="VoxForge Repo" /></a>
 </p>
 
-Modular speech synthesis server and visual workflow runner. Unifies 10+ local and cloud speech engines behind a single Rust core with zero-latency streaming.
+A self-hosted text-to-speech server written in Rust.
 
-- **Modular Rust Workspace:** Decoupled crates (`voxforge-api`, `voxforge-hardware`, `voxforge-pipeline`, `voxforge-cli`) powered by Axum.
-- **Hardware-Aware Adaptive Dispatch:** Auto-detects CPU vector extensions (AVX2, AVX-512, NEON) and GPU acceleration (CUDA, Apple MPS, DirectML) to dynamically allocate optimal engine models.
-- **DAG Pipeline Runner:** Node-based directed acyclic graph builder to chain multi-speaker audio graphs, prosody controls, and pause markers.
-- **Tri-Tier Storage:** Zero-dependency SQLite (WAL mode) for desktop, PostgreSQL for Docker self-hosting, and Supabase RLS for multi-tenant deployments.
-- **API & Security:** OpenAI-compatible `/v1/audio/speech` endpoint, token-bucket rate limiting, and granular scope permissions (`tts:read`, `tts:write`, `pipeline:admin`).
+- **Unified API:** Puts multiple TTS engines behind one API, including an OpenAI-compatible endpoint.
+- **Hardware Detection:** Detects available CPU and GPU hardware and chooses a suitable engine.
+- **API Controls:** Includes rate limiting and API permissions.
 
 ```
-Client App (Web / OpenAI SDK)
-      │ HTTP / WebSocket
-      ▼
+Client App (API / OpenAI-Compatible)
+               │
+               ▼
 ┌──────────────────────────────────────────┐
-│             VOXFORGE DAEMON              │
-│  ┌────────────────┐  ┌─────────────────┐ │
-│  │  voxforge-api  │  │voxforge-hardware│ │
-│  │ (Axum 0.8/Auth)│  │ (CUDA/MPS/AVX)  │ │
-│  └───────┬────────┘  └────────┬────────┘ │
-│          ▼                    ▼          │
-│  ┌────────────────────────────────────┐  │
-│  │          DAG Audio Runner          │  │
-│  │ (Piper / Kokoro / Edge-TTS Relays) │  │
-│  └────────────────────────────────────┘  │
-└──────────────────────────────────────────┘
+│          VOXFORGE SERVER (RUST)          │
+│     Rate Limiting & API Permissions      │
+├────────────────────┬─────────────────────┤
+│ CPU / GPU Hardware │   TTS Engine        │
+│ Detection          │   Selection         │
+└────────────────────┴─────────────────────┘
 ```
 
-**Stack:** `Rust` · `Axum` · `React 19` · `TypeScript` · `Docker` · `SQLite/PostgreSQL`
+**Stack:** `Rust` · `Axum` · `React` · `TypeScript` · `Docker` · `SQLite` · `PostgreSQL`
 
 <br/>
 
@@ -194,40 +184,37 @@ Client App (Web / OpenAI SDK)
 <td width="50%" valign="top">
 
 <h3>✦ 03. Smart Bin</h3>
-<b>AI-Powered Waste Segregation</b>
+<b>AI Waste Sorter</b>
 
 <p>
-  <a href="https://github.com/amg555/smart-dustbin"><img src="https://img.shields.io/badge/Type-Hardware--Software_System-10b981?style=flat-square" alt="System Type" /></a>
-  <a href="https://github.com/amg555/smart-dustbin"><img src="https://img.shields.io/badge/Repo-amg555%2Fsmart--dustbin-blue?style=flat-square&logo=github&logoColor=white" alt="Smart Bin Repo" /></a>
+  <a href="https://github.com/AMG555/smart-dustbin"><img src="https://img.shields.io/badge/Runs-Fully_Offline-10b981?style=flat-square" alt="Runs Fully Offline" /></a>
+  <a href="https://github.com/AMG555/smart-dustbin"><img src="https://img.shields.io/badge/Repo-AMG555%2Fsmart--dustbin-blue?style=flat-square&logo=github&logoColor=white" alt="Smart Bin Repo" /></a>
 </p>
 
-Automated waste classification and physical mechanical routing system engineered for real-time edge execution.
+An offline waste-sorting bin powered by a YOLOv11 model on a Raspberry Pi.
 
-- **Edge Computer Vision:** Custom-trained YOLOv11 model running locally on Raspberry Pi 4 for real-time item detection and 4-way stream classification (*Plastic, Metal, Paper, Glass*).
-- **Physical Actuation:** Dual-axis servo mechanical guide powered by a PCA9685 16-channel PWM driver and high-torque MG996R servos.
-- **Sub-2-Second Cycle:** IR proximity sensor triggers image capture only on insertion, completing inference and mechanical sorting in under 2 seconds.
-- **Telemetry & Monitoring:** Four HC-SR04 ultrasonic sensors track fill levels per compartment with automated alert thresholds.
-- **Offline-First Resilience:** Self-contained edge inference runs without requiring persistent cloud network connectivity.
+- **Classification:** Identifies plastic, metal, paper, and glass locally using YOLOv11 and OpenCV.
+- **Sorting:** Directs items into compartments using servo motors.
+- **Status:** About 75% accuracy; improving the dataset is the next step.
 
 ```
-Waste Insertion ──► IR Trigger ──► Pi Camera Module
-                                          │
-                                          ▼
-┌──────────────────────────────────────────────────┐
-│           EDGE RUNTIME (RASPBERRY PI 4)          │
-│  YOLOv11 Tensor Inference (<2s Latency)          │
-│  [Plastic]     [Metal]     [Paper]     [Glass]   │
-└─────────────────────────┬────────────────────────┘
-                          ▼
-             PCA9685 PWM Servo Mechanism
+Camera Input ──► Raspberry Pi (OpenCV)
+                        │
+                        ▼
+┌──────────────────────────────────────────┐
+│           YOLOv11 (Offline)              │
+│   [Plastic]   [Metal]   [Paper]  [Glass] │
+└───────────────────────┬──────────────────┘
+                        ▼
+              Servo Sorting Mechanism
 ```
 
-**Stack:** `Python` · `YOLOv11` · `Raspberry Pi 4` · `OpenCV` · `PCA9685/PWM` · `Sensors`
+**Stack:** `Python` · `YOLOv11` · `OpenCV` · `Raspberry Pi`
 
 <br/>
 
 <div align="center">
-  <a href="https://github.com/amg555/smart-dustbin"><b>View Smart Bin Repository →</b></a>
+  <a href="https://github.com/AMG555/smart-dustbin"><b>View Smart Bin Repository →</b></a>
 </div>
 
 </td>
@@ -236,81 +223,47 @@ Waste Insertion ──► IR Trigger ──► Pi Camera Module
 
 ---
 
-### ◈ The AI-Native Workflow
-
-I leverage artificial intelligence as an **execution multiplier**, not a cognitive substitute. AI increases implementation throughput; engineering judgment directs architecture and ensures correctness.
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<h4>⚡ AI-Amplified Execution</h4>
-
-- Rapid exploratory prototyping and API contract mocking.
-- Elimination of repetitive boilerplate across client/server boundaries.
-- Generating edge-case test vectors and synthetic validation scenarios.
-- Accelerated documentation and structural refactoring.
-
-</td>
-<td width="50%" valign="top">
-
-<h4>🧠 Human Engineering Ownership</h4>
-
-- Multi-tenant data isolation and security boundary design.
-- Database schema modeling and strict invariant validation.
-- Concurrency, memory profiling, and low-level performance tradeoffs.
-- Critical path debugging, telemetry instrumentation, and failure-mode analysis.
-
-</td>
-</tr>
-</table>
-
----
-
-### ◈ Defensible Technical Arsenal
-
-Technologies grounded in shipped repositories and real-world architectures:
+### ◈ Skills
 
 <table width="100%">
 <tr>
 <td width="25%" valign="top">
 
-**Product & Interfaces**
-- Next.js
+**Frontend**
 - React
-- React Native / Expo
+- Next.js
+- React Native
 - TypeScript
 - Tailwind CSS
 
 </td>
 <td width="25%" valign="top">
 
-**Backend & Data**
-- Node.js / Express
-- FastAPI / Python
+**Backend**
+- Node.js
+- Python (FastAPI)
 - PostgreSQL
-- Supabase (RLS)
+- Supabase
 - Redis
+- Rust (Axum)
 
 </td>
 <td width="25%" valign="top">
 
-**Systems & Infra**
-- Rust (Axum, Cargo)
-- Docker / Multi-Arch
-- Linux Environments
-- Cloudflare Workers / Edge
-- CI/CD & Git Automation
+**Tools**
+- Git
+- Docker
+- CI/CD
+- Cloudflare
+- Linux
 
 </td>
 <td width="25%" valign="top">
 
-**AI & Edge**
-- YOLO (Computer Vision)
-- OpenCV
-- OpenAI API Architecture
-- Raspberry Pi (GPIO / PWM)
-- Embedded Linux Telemetry
+**Other**
+- Computer vision (YOLO, OpenCV)
+- Raspberry Pi
+- Using AI tools to build faster
 
 </td>
 </tr>
@@ -318,27 +271,19 @@ Technologies grounded in shipped repositories and real-world architectures:
 
 ---
 
-### ◈ Engineering Principles
-
-- **Build complete systems, not orphaned features.** A feature is only done when it has data invariants, automated error recovery, telemetry, and a clear user interface.
-- **Enforce boundaries at the data and type level.** UI validation is for ergonomics; database constraints, RLS policies, and strict types are for truth.
-- **Automate what repeats; deeply audit what is critical.** Use machines to accelerate mechanical plumbing so human attention is concentrated on architecture and reliability.
-- **Ship to real environments early.** Software in production teaches you more in 24 hours than speculative whiteboard design does in a month.
-
----
-
-### ◈ Connect & Signal
+### ◈ Contact
 
 <p align="center">
-  <b>Actively building products · Open to building high-impact systems with ambitious engineering teams.</b>
+  <b>Open for full-time roles and freelance work. Email me at <a href="mailto:amgt503@gmail.com">amgt503@gmail.com</a>.</b>
 </p>
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-AMG555-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AMG555)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amal_George-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amal-george-740036320)
+[![Portfolio](https://img.shields.io/badge/Portfolio-amalgeorge.pages.dev-0284C7?style=for-the-badge&logo=cloudflare&logoColor=white)](https://amalgeorge.pages.dev)
 [![Email](https://img.shields.io/badge/Email-amgt503%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amgt503@gmail.com)
-[![Dormico](https://img.shields.io/badge/Platform-Dormico.in-D97706?style=for-the-badge&logo=google-chrome&logoColor=white)](https://dormico.in)
+[![Dormico](https://img.shields.io/badge/Product-Dormico.in-D97706?style=for-the-badge&logo=google-chrome&logoColor=white)](https://dormico.in)
 
 </div>
 
